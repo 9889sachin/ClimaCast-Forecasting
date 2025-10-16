@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClimaCast | Modern Weather</title>
+    <link rel="shortcut icon" href="./image/logo.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="app-background"></div>
+
+    <div class="app-wrapper">
+        <header class="app-header">
+            <h1 class="app-title">ClimaCast ✨ Forecasting</h1>
+        </header>
+        
+        <main class="weather-card-container">
+            <div class="weather-card">
+                <form id="weather-form">
+                    <input type="text" id="weather-input" placeholder="Enter a city name..." autocomplete="off">
+                    <button id="weather-btn" type="submit">Search</button>
+                </form>
+                
+                <div id="loading-spinner" class="hidden">
+                    <div class="spinner-path"></div>
+                    <p>Fetching amazing weather...</p>
+                </div>
+
+                <div id="weather-info">
+                    <p class="placeholder-text">Your city's forecast will appear here.</p>
+                </div>
+            </div>
+        </main>
+
+        <footer class="app-footer">
+            <p>© 2025 Sachin Pal. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
